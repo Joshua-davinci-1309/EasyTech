@@ -1,4 +1,4 @@
-# EasyTechForEveryone
+# EasyTech
 
 **Websites and simple automation for local businesses in Zambia.**
 
